@@ -4,6 +4,14 @@
 
 底子拿的是 meow-memory 0.33.6（MIT，Phant0Meow），这点我在 NOTICE 里写清楚了。我做的是在她上面加了我自己需要、她那边没有的几样东西：能翻能改的记忆库、删除确认和回收站、以及三颗开关。其余代码原样保留。
 
+## 装
+
+```
+npm i xinglan-memory
+```
+
+或者直接 `git clone https://github.com/a123a593/xinglan-memory.git`。两种方式都只负责把文件拿到手，放进 DSH 插件目录后，还要在 `cordis.patch.yml` 里加一行 `xinglan-memory`，再热重载插件，见下面「安装细节」。
+
 ## 它是怎么记事的
 
 记忆分七层，各管一段：
@@ -28,7 +36,7 @@
 
 **三颗开关**：记忆库页面、回收站、允许 AI 删除记忆。第三个关掉以后，AI 只能读不能删，删改全归你自己在记忆库里做。
 
-## 安装
+## 安装细节
 
 把仓库放进 DSH 插件的加载路径，`cordis.patch.yml` 里那条 insert 的 id 和 package.json 的 name 必须一致（都是 `xinglan-memory`），否则会报 `loaded without registering`。改完热重载插件。
 
