@@ -13,3 +13,6 @@ mytrashbin/
 /.pr-body.md
 /.pr-body-*.md
 /storage/
+
+# build 产物的 sourcemap 不进仓库
+lib/*.map

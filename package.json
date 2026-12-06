@@ -1,14 +1,14 @@
 {
   "name": "xinglan-memory",
   "version": "0.4.6",
-  "description": "星澜记忆：以 meow-memory 为底包的 DSH 记忆插件，补上记忆库、删除确认与 7 天回收站。",
+  "description": "DSH 长期记忆插件：七层记忆 + 可编辑记忆库 + 回收站",
   "keywords": [
     "dsh",
-    "dsh-plugin",
+    "deepseek-harness",
     "memory",
-    "sqlite",
-    "agent-memory",
-    "xinglan"
+    "plugin",
+    "cordis",
+    "sqlite"
   ],
   "type": "module",
   "main": "lib/index.js",
@@ -19,12 +19,16 @@
     "./package.json": "./package.json"
   },
   "files": [
-    "lib/index.js",
-    "lib/index.js.map",
-    "lib/client.js",
-    "lib/client.js.map",
-    "lib/prompts/**",
-    "cordis.patch.yml"
+    "lib/*.js",
+    "lib/prompts/",
+    "src/",
+    "cordis.patch.yml",
+    "README.md",
+    "README.en.md",
+    "README.pt-br.md",
+    "NOTICE.md",
+    "LICENSE",
+    "CHANGELOG.md"
   ],
   "repository": {
     "type": "git",
@@ -61,5 +65,15 @@
       "optional": true
     }
   },
-  "author": "阿U"
+  "author": "阿U",
+  "homepage": "https://github.com/a123a593/xinglan-memory#readme",
+  "bugs": {
+    "url": "https://github.com/a123a593/xinglan-memory/issues"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
 }
