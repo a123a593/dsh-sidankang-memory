@@ -1,10 +1,12 @@
 {
   "name": "xinglan-memory",
-  "version": "0.4.6",
-  "description": "DSH 长期记忆插件：七层记忆 + 可编辑记忆库 + 回收站",
+  "version": "0.4.8",
+  "description": "DeepSeek Harness（DSH）长期记忆插件：七层记忆、可编辑记忆库、回收站。",
   "keywords": [
     "dsh",
+    "dsh-plugin",
     "deepseek-harness",
+    "dsd-memory",
     "memory",
     "plugin",
     "cordis",
