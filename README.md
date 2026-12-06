@@ -16,6 +16,12 @@
 npm i xinglan-memory
 ```
 
+说明：国内镜像（如 npmmirror）同步有延迟，可能仍拿到旧版本。需要最新版时显式指定源：
+
+```
+npm i xinglan-memory --registry=https://registry.npmjs.org
+```
+
 方式二，克隆仓库：
 
 ```
