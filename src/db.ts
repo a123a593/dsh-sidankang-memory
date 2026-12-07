@@ -628,7 +628,7 @@ export class MemoryDb {
     return Date.now() - row.run_at < hours * 3600_000
   }
 
-  // ── 回收站（星澜增补）：软删 → 恢复 → 物理清除 ─────────────────────────
+  // ── 回收站（斯丹康增补）：软删 → 恢复 → 物理清除 ─────────────────────────
   /** 软删：进回收站。返回 false = 不存在或已在回收站。 */
   trash(level: Level, id: string): boolean {
     return this.p(`UPDATE ${level} SET deleted_at = ? WHERE id = ? AND deleted_at IS NULL`).run(Date.now(), id).changes > 0

@@ -890,7 +890,7 @@ export function apply(ctx: any): () => void {
   } catch (e) {
     console.warn('[meow-memory] 设置页注册失败（不影响折叠与图标）：', e)
   }
-  // 星澜增补：记忆库 / 回收站（独立分区，失败不影响设置页与折叠）。
+  // 斯丹康增补：记忆库 / 回收站（独立分区，失败不影响设置页与折叠）。
   try {
     disposers.push(applyLibraryPage(ctx))
   } catch (e) {
@@ -906,7 +906,7 @@ export function apply(ctx: any): () => void {
   const style = document.createElement('style')
   style.dataset.meowMemoryCss = 'true'
   // 0.1.6 加载器认领无主 <style> 并在其他插件热替换时连坐删除——必须自报家门。
-  style.dataset.plugin = 'xinglan-memory'
+  style.dataset.plugin = 'dsh-sidankang-memory'
   style.textContent = FOLD_CSS
   document.head.appendChild(style)
   const slots = ctx?.slots
@@ -916,7 +916,7 @@ export function apply(ctx: any): () => void {
     disposers.push(slots.inject('conversation.composer.dock', () => slots.register(
       {
         name: 'conversation.composer.dock',
-        id: 'xinglan-memory',
+        id: 'dsh-sidankang-memory',
         order: 90,
       },
       MemoryFoldDock,
@@ -933,7 +933,7 @@ export function apply(ctx: any): () => void {
     disposers.push(slots.inject('conversation.session.header.actions', () => slots.register(
       {
         name: 'conversation.session.header.actions',
-        id: 'xinglan-memory',
+        id: 'dsh-sidankang-memory',
         order: 200,
       },
       makeDelegateVanishDock(refreshSubagents),

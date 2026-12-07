@@ -73,7 +73,7 @@ const WELCOME_GUIDE_SEEN_ID = '__welcomeGuide__'
 const FIRST_CREATE_NOTICE_SEEN_ID = '__firstCreateNotice__'
 import { collectDreamStates, headerOf, DreamStateBroadcast, type PersistedSessionLike } from './dream-signal.js'
 
-export const name = 'xinglan-memory'
+export const name = 'dsh-sidankang-memory'
 export const inject = ['tools']
 
 /** 记忆来源机器元数据，供前端与下游消费，解耦于自然语言文本。 */
@@ -212,11 +212,11 @@ function homeDirPresetsDefault(): Record<string, string> {
 const config = z.object({
   /** 总开关：false 时注入、反思、工具全部停用。 */
   enabled: z.boolean().default(true),
-  /** 星澜增补：记忆库页面（设置分区 + 5 条数据路由）。关掉后该分区不注册、路由 404。 */
+  /** 斯丹康增补：记忆库页面（设置分区 + 5 条数据路由）。关掉后该分区不注册、路由 404。 */
   libraryEnabled: z.boolean().default(true),
-  /** 星澜增补：回收站。关掉后删除即彻底删除，列表不再出回收站标签。 */
+  /** 斯丹康增补：回收站。关掉后删除即彻底删除，列表不再出回收站标签。 */
   trashEnabled: z.boolean().default(true),
-  /** 星澜增补：允许 AI 删除/恢复记忆（仍受写入档约束）。关掉后两个工具直接拒绝。 */
+  /** 斯丹康增补：允许 AI 删除/恢复记忆（仍受写入档约束）。关掉后两个工具直接拒绝。 */
   aiDelete: z.boolean().default(true),
   /** 记忆目录（相对工作区）。 */
   projectDir: z.string().default('.dsh-meow'),
@@ -2233,7 +2233,7 @@ async function applyInner(ctx: Context, config: unknown): Promise<void> {
           })()
         }),
       })
-      // ── 星澜增补：记忆库数据面（列表 / 保存 / 删除 / 恢复 / 彻底删除） ──────
+      // ── 斯丹康增补：记忆库数据面（列表 / 保存 / 删除 / 恢复 / 彻底删除） ──────
       // workspace 缺省用本插件配置的 projectDir 所属主机工作区；客户端每次带 ?workspace=
       // 以便多工作区切换。回收站条目只在这里出（?trash=1），AI 侧读路径全部过滤。
       const wsOf = (req: unknown): string | null => {

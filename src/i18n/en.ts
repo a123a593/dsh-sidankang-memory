@@ -60,7 +60,7 @@ export const en: Record<UiKey, string> = {
   'part.panel.off': 'Off',
 
   // ── settings tab ──────────────────────────────────────────────────────────
-  'settings.title': 'Meow memory',
+  'settings.title': 'Sidankang Memory',
   'settings.summary':
     'Every setting of the cross-session memory plugin. Changes are stored in DSH settings (per field; "Restore default" goes back to the plugin factory default and ignores the patch assembly baseline); they take effect after a hot reload or restart of the meow-memory plugin.',
   'settings.loading': 'Loading meow-memory configuration…',

@@ -23,7 +23,7 @@ import * as React from 'react'
 import { factoryDefaultOf } from './defaults.js'
 import { getUiLocale, onUiLocaleChange, t, UI_KEYS, type UiKey } from './i18n/index.js'
 
-const SETTINGS_NS = 'xinglan-memory'
+const SETTINGS_NS = 'dsh-sidankang-memory'
 const CSS_ID = 'meow-memory-settings-css'
 
 const CSS = `

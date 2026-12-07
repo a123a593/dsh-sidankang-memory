@@ -49,7 +49,7 @@ export const zh: Record<UiKey, string> = {
   'part.panel.off': '关闭',
 
   // ── 设置页 ────────────────────────────────────────────────────────────────
-  'settings.title': '星澜记忆',
+  'settings.title': '斯丹康记忆',
   'settings.summary':
     '跨会话记忆插件的全部设置。改动保存在 DSH 设置里（字段级，「恢复默认」= 回到插件出厂默认，不受 patch 装配基线影响）；生效需要热重载/重启 meow-memory 插件。',
   'settings.loading': '喵记忆配置加载中…',

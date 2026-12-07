@@ -1,6 +1,6 @@
-# 星澜记忆 bundle patch：把本插件插进 profile 的层栈。
-# 与 meow-memory 的 patch 形状一致，只是 id/name 换成 dsh-xinglan-memory——
+# 斯丹康记忆 bundle patch：把本插件插进 profile 的层栈。
+# 与 meow-memory 的 patch 形状一致，只是 id/name 换成 dsh-sidankang-memory——
 # 两者不能同时装（工具名相同），装了这个就要把 meow-memory 那条删掉。
 - insert:
-    - id: dsh-xinglan-memory
-      name: 'dsh-xinglan-memory'
+    - id: dsh-sidankang-memory
+      name: 'dsh-sidankang-memory'

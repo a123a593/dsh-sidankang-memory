@@ -1,11 +1,11 @@
-# 星澜记忆
+# 斯丹康记忆
 
 面向 **DeepSeek Harness（DSH）** 的长期记忆插件。DSH 是 DeepSeek 的 Agent 运行框架，插件由 Cordis 装配，本仓库按其插件接口实现，包含服务端工具、设置分区与 web 侧客户端三部分。
 
 本插件以 **meow-memory 0.33.6**（作者 Phant0Meow，MIT 许可）为基础开发，在其之上新增三项功能：可视化记忆库、删除确认与回收站、以及记忆库相关开关。上游代码除标注段落外保持不变，具体范围见 [NOTICE.md](NOTICE.md)。
 
-- 仓库：https://github.com/a123a593/dsh-xinglan-memory
-- npm：`npm i dsh-xinglan-memory`
+- 仓库：https://github.com/a123a593/dsh-sidankang-memory
+- npm：`npm i dsh-sidankang-memory`
 - 作者：阿U
 
 ## 安装
@@ -13,22 +13,22 @@
 方式一，从 npm 获取：
 
 ```
-npm i dsh-xinglan-memory
+npm i dsh-sidankang-memory
 ```
 
 说明：国内镜像（如 npmmirror）同步有延迟，可能仍拿到旧版本。需要最新版时显式指定源：
 
 ```
-npm i dsh-xinglan-memory --registry=https://registry.npmjs.org
+npm i dsh-sidankang-memory --registry=https://registry.npmjs.org
 ```
 
 方式二，克隆仓库：
 
 ```
-git clone https://github.com/a123a593/dsh-xinglan-memory.git
+git clone https://github.com/a123a593/dsh-sidankang-memory.git
 ```
 
-两种方式都只完成文件获取。插件生效还需要三步：将包放入 DSH 插件目录；在 `cordis.patch.yml` 的 insert 中登记 `dsh-xinglan-memory`；重载插件。具体见下文「安装细节」。
+两种方式都只完成文件获取。插件生效还需要三步：将包放入 DSH 插件目录；在 `cordis.patch.yml` 的 insert 中登记 `dsh-sidankang-memory`；重载插件。具体见下文「安装细节」。
 
 ## 记忆分层
 
@@ -56,11 +56,11 @@ git clone https://github.com/a123a593/dsh-xinglan-memory.git
 
 ## 安装细节
 
-把仓库放进 DSH 插件的加载路径，`cordis.patch.yml` 里那条 insert 的 id 和 package.json 的 name 必须一致（都是 `dsh-xinglan-memory`），否则会报 `loaded without registering`。改完热重载插件。
+把仓库放进 DSH 插件的加载路径，`cordis.patch.yml` 里那条 insert 的 id 和 package.json 的 name 必须一致（都是 `dsh-sidankang-memory`），否则会报 `loaded without registering`。改完热重载插件。
 
 `lib/` 里是构建好的产物，直接装就不用自己 build；要改源码就 `node build.mjs`。
 
-也发到了 npm，装的时候 `npm i dsh-xinglan-memory`，包里的 `lib/` 拿来即用。但 npm 只管把文件放到位，挂载还是得自己配 patch 那一行。
+也发到了 npm，装的时候 `npm i dsh-sidankang-memory`，包里的 `lib/` 拿来即用。但 npm 只管把文件放到位，挂载还是得自己配 patch 那一行。
 
 ## 设置
 

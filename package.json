@@ -1,7 +1,7 @@
 {
-  "name": "dsh-xinglan-memory",
-  "version": "0.4.10",
-  "description": "DeepSeek Harness（DSH）长期记忆插件：七层记忆、可编辑记忆库、回收站。",
+  "name": "dsh-sidankang-memory",
+  "version": "0.4.11",
+  "description": "斯丹康记忆 —— DeepSeek Harness（DSH）长期记忆插件：七层记忆、可编辑记忆库、回收站。",
   "keywords": [
     "dsh",
     "dsh-plugin",
@@ -34,7 +34,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/a123a593/dsh-xinglan-memory.git"
+    "url": "git+https://github.com/a123a593/dsh-sidankang-memory.git"
   },
   "license": "MIT",
   "dsh": {
@@ -68,9 +68,9 @@
     }
   },
   "author": "阿U",
-  "homepage": "https://github.com/a123a593/dsh-xinglan-memory#readme",
+  "homepage": "https://github.com/a123a593/dsh-sidankang-memory#readme",
   "bugs": {
-    "url": "https://github.com/a123a593/dsh-xinglan-memory/issues"
+    "url": "https://github.com/a123a593/dsh-sidankang-memory/issues"
   },
   "engines": {
     "node": ">=22"

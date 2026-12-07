@@ -53,7 +53,7 @@ export interface MemoryToolGate {
 
 let toolGate: MemoryToolGate | undefined
 /** host 在 apply 时注入门控判定器（活配置闭包；随插件重载重建）。 */
-/** 星澜增补：AI 删除/恢复总授权（设置页 aiDelete 开关）。 */
+/** 斯丹康增补：AI 删除/恢复总授权（设置页 aiDelete 开关）。 */
 let aiDeleteEnabled = true
 export function setAiDeleteEnabled(value: boolean): void {
   aiDeleteEnabled = value
@@ -1157,7 +1157,7 @@ function homeTool(): ToolDefinition {
 }
 
 
-/** 星澜增补：删除进回收站（受写权限约束；回收站对 AI 完全不可见）。 */
+/** 斯丹康增补：删除进回收站（受写权限约束；回收站对 AI 完全不可见）。 */
 function deleteTool(dir: string): ToolDefinition {
   return {
     name: 'memory_delete',
@@ -1211,7 +1211,7 @@ function deleteTool(dir: string): ToolDefinition {
   }
 }
 
-/** 星澜增补：从回收站恢复。 */
+/** 斯丹康增补：从回收站恢复。 */
 function restoreTool(dir: string): ToolDefinition {
   return {
     name: 'memory_restore',

@@ -1,5 +1,5 @@
 /**
- * 星澜增补 —— 记忆库标签页（settings.section 二级分区）。
+ * 斯丹康增补 —— 记忆库标签页（settings.section 二级分区）。
  *
  * 底包（meow-memory）只有设置页，看不到具体记忆。这里补三样它没有的：
  *   1. 记忆库：全部记忆可看、可搜、可直接改（命中纯蓝底，不加复制/朗读/追问条）；
@@ -11,7 +11,7 @@
 import * as React from 'react'
 
 const SECTION_NS = 'meow-memory-library'
-const CSS_ID = 'xinglan-memory-library-css'
+const CSS_ID = 'dsh-sidankang-memory-library-css'
 
 const CSS = `
 /* 配色全部走宿主变量：宿主可能是浅色或深色主题，写死颜色就会白底白字。
@@ -238,7 +238,7 @@ export function MemoryLibrary(): React.ReactElement {
   }
 
   const header = React.createElement('div', { className: 'xlm_lib_head' },
-    React.createElement('span', { className: 'xlm_lib_title' }, '星澜记忆'),
+    React.createElement('span', { className: 'xlm_lib_title' }, '斯丹康记忆'),
     React.createElement('span', { className: 'xlm_lib_meta' }, 'v0.4.3 · 阿U'),
   )
 
@@ -397,7 +397,7 @@ export function MemoryLibrary(): React.ReactElement {
   )
 }
 
-/** 注册「星澜记忆」二级设置分区。宿主没有 settings.section 时静默跳过。 */
+/** 注册「斯丹康记忆」二级设置分区。宿主没有 settings.section 时静默跳过。 */
 export function applyLibraryPage(ctx: {
   slots?: { inject?: (name: string, cb: () => unknown) => () => void; register?: (slot: unknown, component: unknown) => () => void }
 }): () => void {
